@@ -35,7 +35,7 @@ thinking logically, and building solutions that make an impact.**
 - 💻 Actively practicing **Data Structures & Algorithms** on coding platforms
 - 🏅 Earned **2★ on CodeChef**
 - 🎯 Consistently **Practicing Leetcode**
-- ☁️ **Building Projects Using Java, Python, Full stack**.
+- ☁️ **Built Projects Using Java, Python, Full stack**.
 
 ---
 
