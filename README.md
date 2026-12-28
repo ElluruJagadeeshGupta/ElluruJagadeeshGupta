@@ -33,7 +33,7 @@ thinking logically, and building solutions that make an impact.**
 
 - 🎓 Maintained a **strong academic record** throughout my B.Tech journey 
 - 💻 Actively practicing **Data Structures & Algorithms** on coding platforms
-- 🏅 Earned **2★ on CodeChef**
+- 🏅 Earned **3★ on CodeChef**
 - 🎯 Consistently **Practicing Leetcode**
 - ☁️ **Built Projects Using Java, Python, Full stack**.
 
